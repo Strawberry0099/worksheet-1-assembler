@@ -1,14 +1,14 @@
-# UWE Worksheet 1 – An Echo of Assembler
+UWE Worksheet 1 – An Echo of Assembler
 
-## 1. Introduction
+1. Introduction
 
 This repository contains my solutions for UWE Worksheet 1: An Echo of Assembler.
 
 The worksheet introduces assembly language programming using NASM in a Linux environment. The exercises demonstrate arithmetic, user input and output, loops, arrays, conditional statements and linking assembly programs with C.
 
-## 2. Repository Structure
+2. Repository Structure
 
-```text
+
 worksheet-1-assembler/
 ├── README.md
 ├── Makefile
@@ -30,9 +30,9 @@ worksheet-1-assembler/
     ├── task2_welcome.asm
     ├── task2_array.asm
     └── task2_range.asm
-```
 
-## 3. Requirements
+
+3. Requirements
 
 The programs were developed using:
 
@@ -42,25 +42,25 @@ The programs were developed using:
 - GNU Make
 - 32-bit compilation and linking support
 
-## 4. Compilation Instructions
+4. Compilation Instructions
 
 To compile all programs, open a terminal in the repository directory and run:
 
-```bash
+bash
 make
-```
+
 
 The Makefile automatically assembles and links all five programs.
 
 To remove generated object files and executable programs, run:
 
-```bash
+bash
 make clean
-```
 
-## 5. Task 1 – Basic Arithmetic
 
-**Source file:** `src/task1.asm`
+5. Task 1 – Basic Arithmetic
+
+Source file: `src/task1.asm`
 
 This program demonstrates basic arithmetic operations in assembly language.
 
@@ -70,19 +70,19 @@ The program:
 3. Adds the second integer to the value in EAX.
 4. Displays the result using the assembly I/O routines.
 
-**Expected output:**
+Expected output:
 
-```text
+text
 30
-```
 
-**Screenshot – Task 1:**
+
+Screenshot of Task 1:
 
 ![Task 1 output](screenshots/task1.png)
 
-## 6. Task 1.2 – Adding Two User-Entered Numbers
+6. Task 1.2 – Adding Two User-Entered Numbers
 
-**Source file:** `src/task1_2.asm`
+Source file: `src/task1_2.asm`
 
 This program asks the user to enter two integers and calculates their sum.
 
@@ -94,26 +94,26 @@ The program:
 5. Adds the two numbers.
 6. Displays both numbers and their calculated sum.
 
-**Example input:**
+Example input:
 
-```text
+text
 10
 20
-```
 
-**Expected output:**
 
-```text
+Expected output:
+
+
 The sum of 10 and 20 is: 30
-```
 
-**Screenshot – Task 1.2:**
+
+Screenshot of Task 1.2:
 
 ![Task 1.2 output](screenshots/task1_2.png)
 
-## 7. Task 2 – Welcome Message
+7. Task 2 – Welcome Message
 
-**Source file:** `src/task2_welcome.asm`
+Source file: `src/task2_welcome.asm`
 
 This program demonstrates user input, output and loops.
 
@@ -126,47 +126,47 @@ The program:
 
 The program uses the C library functions `printf` and `scanf` for input and output.
 
-**Example valid input:**
+Example valid input:
 
-```text
-Alex
+
+Winnie
 51
-```
 
-**Expected behaviour:**
 
-The program displays `Welcome, Alex!` 51 times.
+Expected behaviour:
 
-**Screenshot – Welcome Message:**
+The program displays `Welcome, Winnie!` 51 times.
+
+Screenshot of Welcome Message:
 
 ![Welcome message output](screenshots/welcome.png)
 
-### 7.1 Invalid Input Test
+7.1 Invalid Input Test
 
 The program also checks that the entered number is within the permitted range.
 
 For example, entering 50 should display an error message.
 
-**Example input:**
+Example input:
 
-```text
-Alex
+
+Winnie
 50
-```
 
-**Expected output:**
 
-```text
+Expected output:
+
+
 Error: Number must be between 51 and 99.
-```
 
-**Screenshot – Invalid Welcome Input:**
+
+Screenshot of Invalid Welcome Input:
 
 ![Welcome error output](screenshots/welcome_error.png)
 
-## 8. Task 2 – Array Sum
+8. Task 2 – Array Sum
 
-**Source file:** `src/task2_array.asm`
+Source file: `src/task2_array.asm`
 
 This program demonstrates how to initialise an array and calculate the sum of its elements.
 
@@ -176,21 +176,21 @@ The program:
 3. Uses another loop to add all the array elements.
 4. Displays the final sum.
 
-**Expected output:**
+Expected output:
 
-```text
+
 The sum of the array is: 5050
-```
+
 
 The result is 5050 because the program adds all integers from 1 to 100.
 
-**Screenshot – Array Sum:**
+Screenshot of Array Sum:
 
 ![Array sum output](screenshots/array.png)
 
-## 9. Task 2 – Range Sum
+9. Task 2 – Range Sum
 
-**Source file:** `src/task2_range.asm`
+Source file: `src/task2_range.asm`
 
 This program calculates the sum of integers within a range entered by the user.
 
@@ -203,52 +203,52 @@ The program:
 6. Calculates the sum of the selected range.
 7. Displays the result or an error message if the range is invalid.
 
-**Example input:**
+Example input:
 
-```text
+
 Enter starting number (1-100): 1
 Enter ending number (1-100): 10
-```
 
-**Expected output:**
 
-```text
+Expected output:
+
+
 The sum is: 55
-```
 
-**Screenshot – Range Sum:**
+
+Screenshot of Range Sum:
 
 ![Range sum output](screenshots/range.png)
 
-### 9.1 Invalid Range Test
+9.1 Invalid Range Test
 
 The program checks that the starting and ending numbers form a valid range.
 
 For example, entering 100 as the starting number and 1 as the ending number should display:
 
-```text
-Invalid range!
-```
 
-**Screenshot – Invalid Range:**
+Invalid range!
+
+
+Screenshot of Invalid Range:
 
 ![Invalid range output](screenshots/range_error.png)
 
-## 10. Successful Compilation
+10. Successful Compilation
 
 All five programs can be compiled using the Makefile by running:
 
-```bash
+bash
 make
-```
+
 
 The following screenshot shows the successful compilation of the programs.
 
-**Screenshot – Makefile Build:**
+Screenshot of Makefile Build:
 
 ![Successful Makefile build](screenshots/makefile.png)
 
-## 11. Testing
+11. Testing
 
 The following test cases can be used to check the program outputs.
 
@@ -267,7 +267,7 @@ The following test cases can be used to check the program outputs.
 | Range Sum | 0 and 10 | Invalid range |
 | Range Sum | 1 and 101 | Invalid range |
 
-## 12. Conclusion
+12. Conclusion
 
 This worksheet provided practical experience with NASM assembly language programming in a Linux environment.
 
