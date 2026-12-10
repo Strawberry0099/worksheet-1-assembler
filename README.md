@@ -275,5 +275,11 @@ The exercises covered arithmetic operations, memory storage, user input and outp
 
 The Makefile was used to automate the compilation and linking process, allowing all five programs to be built using a single command.
 
+list of commands for reference:
+./task1
+./task1_2
+./task2_welcome
+./task2_array
+./task2_range
 
 https://github.com/Strawberry0099/worksheet-1-assembler
